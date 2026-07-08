@@ -1,0 +1,34 @@
+INSERT INTO coupons
+(
+    code,
+    minimum_amount,
+    discount_amount,
+    active,
+    created_at,
+    updated_at
+)
+VALUES
+(
+    'GET100',
+    1000,
+    100,
+    TRUE,
+    NOW(),
+    NOW()
+),
+(
+    'GET150',
+    1500,
+    150,
+    TRUE,
+    NOW(),
+    NOW()
+),
+(
+    'GET200',
+    2000,
+    200,
+    TRUE,
+    NOW(),
+    NOW()
+);

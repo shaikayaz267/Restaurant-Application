@@ -1,0 +1,8 @@
+ALTER TABLE food_items
+ADD COLUMN category VARCHAR(100) NOT NULL DEFAULT 'Others' AFTER food_name,
+
+ADD COLUMN rating DOUBLE NOT NULL DEFAULT 0 AFTER quantity,
+
+ADD COLUMN image_url VARCHAR(255) AFTER rating,
+
+ADD COLUMN available BOOLEAN NOT NULL DEFAULT TRUE AFTER image_url;

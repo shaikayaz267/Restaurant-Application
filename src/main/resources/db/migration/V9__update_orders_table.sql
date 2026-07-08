@@ -1,0 +1,14 @@
+ALTER TABLE orders
+ADD COLUMN full_name VARCHAR(255) NOT NULL AFTER user_id,
+
+ADD COLUMN address VARCHAR(500) NOT NULL AFTER full_name,
+
+ADD COLUMN city VARCHAR(255) NOT NULL AFTER address,
+
+ADD COLUMN pincode VARCHAR(6) NOT NULL AFTER city,
+
+ADD COLUMN coupon_code VARCHAR(20) NULL AFTER pincode,
+
+ADD COLUMN discount_amount DOUBLE NOT NULL DEFAULT 0.0 AFTER coupon_code,
+
+ADD COLUMN final_amount DOUBLE NOT NULL DEFAULT 0.0 AFTER total_amount;
