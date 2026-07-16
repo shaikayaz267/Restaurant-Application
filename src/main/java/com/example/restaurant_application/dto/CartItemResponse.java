@@ -13,6 +13,8 @@ public class CartItemResponse {
 
     private String foodName;
 
+    private String imageUrl;
+
     private Integer quantity;
 
     private Double price;

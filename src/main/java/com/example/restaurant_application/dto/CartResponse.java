@@ -12,6 +12,7 @@ public class CartResponse {
     private Long cartId;
 
     private Double totalPrice;
+    
 
     private List<CartItemResponse> items;
 }

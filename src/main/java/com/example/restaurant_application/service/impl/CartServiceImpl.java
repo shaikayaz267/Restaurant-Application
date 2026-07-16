@@ -112,7 +112,12 @@ public class CartServiceImpl implements CartService {
                                         .cartItemId(item.getId())
                                         .foodId(item.getFoodItem().getId())
                                         .foodName(item.getFoodItem().getFoodName())
+                                        .imageUrl(
+                                    "http://localhost:8080/uploads/" +
+                                     item.getFoodItem().getImageUrl()
+)
                                         .quantity(item.getQuantity())
+                                        
                                         .price(item.getPrice())
                                         .build())
                         .toList();

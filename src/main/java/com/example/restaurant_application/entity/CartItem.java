@@ -24,6 +24,8 @@ public class CartItem {
     @JoinColumn(name = "food_item_id", nullable = false)
     private FoodItem foodItem;
 
+    
+
     private Integer quantity;
 
     private Double price;
